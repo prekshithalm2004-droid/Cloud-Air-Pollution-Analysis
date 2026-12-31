@@ -1,4 +1,4 @@
-# \# Large-Scale Air Pollution Analysis and Environmental Risk Prediction Using Distributed Computing
+﻿# \# Large-Scale Air Pollution Analysis and Environmental Risk Prediction Using Distributed Computing
 
 # 
 
@@ -90,69 +90,69 @@
 
 # Cloud-Air-Pollution-Analysis/
 
-# │
+# â”‚
 
-# ├── backend/
+# â”œâ”€â”€ backend/
 
-# │   ├── app.py
+# â”‚   â”œâ”€â”€ app.py
 
-# │   ├── security\_config.py
+# â”‚   â”œâ”€â”€ security\_config.py
 
-# │   ├── services/
+# â”‚   â”œâ”€â”€ services/
 
-# │   └── utils/
+# â”‚   â””â”€â”€ utils/
 
-# │
+# â”‚
 
-# ├── frontend/
+# â”œâ”€â”€ frontend/
 
-# │   ├── index.html
+# â”‚   â”œâ”€â”€ index.html
 
-# │   ├── css/
+# â”‚   â”œâ”€â”€ css/
 
-# │   └── js/
+# â”‚   â””â”€â”€ js/
 
-# │
+# â”‚
 
-# ├── datasets/
+# â”œâ”€â”€ datasets/
 
-# │   ├── raw/
+# â”‚   â”œâ”€â”€ raw/
 
-# │   └── processed/
+# â”‚   â””â”€â”€ processed/
 
-# │
+# â”‚
 
-# ├── ml\_models/
+# â”œâ”€â”€ ml\_models/
 
-# │   ├── pollution\_prediction.py
+# â”‚   â”œâ”€â”€ pollution\_prediction.py
 
-# │   └── pm25\_prediction\_model.pkl
+# â”‚   â””â”€â”€ pm25\_prediction\_model.pkl
 
-# │
+# â”‚
 
-# ├── spark\_jobs/
+# â”œâ”€â”€ spark\_jobs/
 
-# │   └── spark\_processing.py
+# â”‚   â””â”€â”€ spark\_processing.py
 
-# │
+# â”‚
 
-# ├── cloud\_storage/
+# â”œâ”€â”€ cloud\_storage/
 
-# ├── database/
+# â”œâ”€â”€ database/
 
-# ├── docs/
+# â”œâ”€â”€ docs/
 
-# ├── reports/
+# â”œâ”€â”€ reports/
 
-# ├── tests/
+# â”œâ”€â”€ tests/
 
-# │
+# â”‚
 
-# ├── requirements.txt
+# â”œâ”€â”€ requirements.txt
 
-# ├── README.md
+# â”œâ”€â”€ README.md
 
-# └── .gitignore
+# â””â”€â”€ .gitignore
 
 # ```
 
@@ -284,7 +284,7 @@
 
 # | RMSE | 9.15 |
 
-# | R² Score | 0.65 |
+# | RÂ² Score | 0.65 |
 
 # 
 
@@ -364,11 +364,11 @@
 
 # \- Actual public-cloud deployment is future work.
 
-# 
+## Conclusion
 
-# \## Conclusion
+The project demonstrates how machine learning, Apache Spark and web technologies can be combined to analyse air pollution data and predict PM2.5 concentration through a local web-based prototype.
 
-# 
+## Dashboard Preview
 
-# The project demonstrates how machine learning, Apache Spark and web technologies can be combined to analyse air pollution data and predict PM2.5 concentration through a local web-based prototype.
+![Air Pollution Analysis Dashboard](docs/dashboard.png)
 
